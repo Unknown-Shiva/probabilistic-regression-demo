@@ -82,10 +82,5 @@ Uses the **California Housing** dataset from `sklearn.datasets` — no download 
 
 - [skpro GitHub](https://github.com/sktime/skpro)
 - [skpro Documentation](https://skpro.readthedocs.io)
-- [European Summer of Code 2026](https://www.esoc.dev)
 
 ---
-
-## Author
-
-Built as part of preparation for contributing to [skpro](https://github.com/sktime/skpro) via [ESoC 2026](https://www.esoc.dev).
